@@ -1,0 +1,120 @@
+/* WeatherApp.css */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+  background: linear-gradient(to bottom right, #e0f2fe, #e0e7ff);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.weather-app {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  width: 100%;
+  max-width: 28rem;
+  text-align: center;
+}
+
+.weather-app h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 1.5rem;
+}
+
+/* Search Form */
+.search-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.search-form input {
+  flex: 1;
+  padding: 0.625rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.search-form input:focus {
+  border-color: #3b82f6;
+}
+
+.search-form button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.625rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.search-form button:hover {
+  background: #2563eb;
+}
+
+/* Loading / Error States */
+.weather-message {
+  color: #64748b;
+  font-size: 0.875rem;
+  min-height: 1.25rem;
+}
+
+.weather-error {
+  color: #dc2626;
+}
+
+/* Weather Data */
+.weather-data h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 0.75rem;
+}
+
+.weather-data .temp {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0.5rem 0;
+}
+
+.weather-data .description {
+  font-size: 1rem;
+  color: #64748b;
+  text-transform: capitalize;
+  margin: 0 0 1rem;
+}
+
+.weather-details {
+  display: flex;
+  justify-content: space-around;
+  font-size: 0.875rem;
+  color: #475569;
+  margin-top: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .search-form {
+    flex-direction: column;
+  }
+
+  .weather-details {
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+  }
+}
